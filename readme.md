@@ -1,3 +1,4 @@
+<img width="1024" height="1024" alt="Gemini_Generated_Image_cb53feefa37ef69f" src="https://github.com/user-attachments/assets/5cb41da2-a077-4660-8b45-6eb5f9cbfb0f" />
 # Deplay
 
 A lightweight, open-source Android TV launcher designed to debloat and streamline the **Play TV BOX 4K**. Deplay focuses strictly on **apps**, **profiles**, and **settings**—no promotional rails, no sponsored rows, and no extra clutter.
