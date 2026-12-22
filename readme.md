@@ -30,8 +30,4 @@ Prebuilt APKs are not published; to install Deplay, build it locally using Andro
 
 ### Build from Source
 
-1. Clone the repository:
-
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/deplay.git
-   cd deplay
+1. Just Download The 7zip And Bulid.
